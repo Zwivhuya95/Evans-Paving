@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects - Evans Paving Pty Ltd</title>
+    <meta name="description" content="Explore our portfolio of completed construction projects including paving, painting, renovations, aluminium, balustrades, and landscaping work.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/jpg" href="images/Logo.jpg">
+</head>
+<body>
+
+    <div class="preloader">
+        <img src="images/Logo.jpg" alt="Evans Paving Logo" class="preloader-logo">
+        <div class="preloader-bar"><div class="preloader-bar-inner"></div></div>
+    </div>
+
+    <div class="scroll-progress"></div>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-logo">
+                <img src="images/Logo.jpg" alt="Evans Paving Logo">
+                <div class="navbar-logo-text"><h1>Evans Paving</h1><span>Building Excellence</span></div>
+            </a>
+            <div class="navbar-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html" class="active">Projects</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <button class="navbar-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <img src="images/Blustrades.jpg" alt="Our Projects" class="page-hero-bg" loading="lazy">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1>Our <span>Projects</span></h1>
+            <div class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span>Projects</span></div>
+        </div>
+    </section>
+
+    <!-- PROJECT FILTERS -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Our Portfolio</span>
+                <h2 class="section-title">Featured <span>Projects</span></h2>
+                <p class="section-subtitle">Browse through our completed projects showcasing our expertise and craftsmanship.</p>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="paving">Paving</button>
+                <button class="filter-btn" data-filter="painting">Painting</button>
+                <button class="filter-btn" data-filter="renovations">Renovations</button>
+                <button class="filter-btn" data-filter="aluminium">Aluminium</button>
+                <button class="filter-btn" data-filter="balustrades">Balustrades</button>
+                <button class="filter-btn" data-filter="landscaping">Landscaping</button>
+            </div>
+            <div class="grid-3 stagger-children" id="projectGrid">
+                <div class="project-item" data-category="paving" data-lightbox data-src="images/Paving (14).jpg" data-gallery="projects">
+                    <img src="images/Paving (14).jpg" alt="Paving Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Luxury Driveway Paving</h3>
+                        <p>Residential - Paving</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="paving" data-lightbox data-src="images/Paving (15).jpg" data-gallery="projects">
+                    <img src="images/Paving (15).jpg" alt="Paving Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Commercial Parking Lot</h3>
+                        <p>Commercial - Paving</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="paving" data-lightbox data-src="images/Paving (16).jpg" data-gallery="projects">
+                    <img src="images/Paving (16).jpg" alt="Paving Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Interlocking Paving</h3>
+                        <p>Residential - Paving</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="paving" data-lightbox data-src="images/Paving (17).jpg" data-gallery="projects">
+                    <img src="images/Paving (17).jpg" alt="Paving Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Walkway Installation</h3>
+                        <p>Commercial - Paving</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="paving" data-lightbox data-src="images/Paving (18).jpg" data-gallery="projects">
+                    <img src="images/Paving (18).jpg" alt="Paving Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Brick Paving Design</h3>
+                        <p>Residential - Paving</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="paving" data-lightbox data-src="images/Paving (19).jpg" data-gallery="projects">
+                    <img src="images/Paving (19).jpg" alt="Paving Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Premium Driveway</h3>
+                        <p>Residential - Paving</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="painting" data-lightbox data-src="images/Painting (1).jpg" data-gallery="projects">
+                    <img src="images/Painting (1).jpg" alt="Painting Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Interior House Painting</h3>
+                        <p>Residential - Painting</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="painting" data-lightbox data-src="images/Painting (2).jpg" data-gallery="projects">
+                    <img src="images/Painting (2).jpg" alt="Painting Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Commercial Building Painting</h3>
+                        <p>Commercial - Painting</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="painting" data-lightbox data-src="images/Painting (3).jpg" data-gallery="projects">
+                    <img src="images/Painting (3).jpg" alt="Painting Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Exterior Painting</h3>
+                        <p>Residential - Painting</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="renovations" data-lightbox data-src="images/Renovation (1).jpg" data-gallery="projects">
+                    <img src="images/Renovation (1).jpg" alt="Renovation Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Home Interior Renovation</h3>
+                        <p>Residential - Renovations</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="renovations" data-lightbox data-src="images/Renovation (2).jpg" data-gallery="projects">
+                    <img src="images/Renovation (2).jpg" alt="Renovation Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Office Renovation</h3>
+                        <p>Commercial - Renovations</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="renovations" data-lightbox data-src="images/Renovation (3).jpg" data-gallery="projects">
+                    <img src="images/Renovation (3).jpg" alt="Renovation Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Ceiling & Tiling</h3>
+                        <p>Residential - Renovations</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="aluminium" data-lightbox data-src="images/Aluminium installation (1).jpg" data-gallery="projects">
+                    <img src="images/Aluminium installation (1).jpg" alt="Aluminium Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Aluminium Windows</h3>
+                        <p>Residential - Aluminium</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="aluminium" data-lightbox data-src="images/Aluminium installation (2).jpg" data-gallery="projects">
+                    <img src="images/Aluminium installation (2).jpg" alt="Aluminium Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Sliding Door Installation</h3>
+                        <p>Residential - Aluminium</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="aluminium" data-lightbox data-src="images/Aluminium installation (3).jpg" data-gallery="projects">
+                    <img src="images/Aluminium installation (3).jpg" alt="Aluminium Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Shop Front Installation</h3>
+                        <p>Commercial - Aluminium</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="balustrades" data-lightbox data-src="images/Balustrades (1).jpg" data-gallery="projects">
+                    <img src="images/Balustrades (1).jpg" alt="Balustrade Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Glass Balustrade</h3>
+                        <p>Residential - Balustrades</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="balustrades" data-lightbox data-src="images/Balustrades (2).jpg" data-gallery="projects">
+                    <img src="images/Balustrades (2).jpg" alt="Balustrade Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Staircase Balustrade</h3>
+                        <p>Residential - Balustrades</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="balustrades" data-lightbox data-src="images/Balustrades.jpg" data-gallery="projects">
+                    <img src="images/Balustrades.jpg" alt="Balustrade Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Balcony Balustrade</h3>
+                        <p>Residential - Balustrades</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="landscaping" data-lightbox data-src="images/Landscaping (1).jpg" data-gallery="projects">
+                    <img src="images/Landscaping (1).jpg" alt="Landscaping Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Garden Design</h3>
+                        <p>Residential - Landscaping</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="landscaping" data-lightbox data-src="images/Landscaping (2).jpg" data-gallery="projects">
+                    <img src="images/Landscaping (2).jpg" alt="Landscaping Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Lawn Installation</h3>
+                        <p>Residential - Landscaping</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="landscaping" data-lightbox data-src="images/Landscaping (3).jpg" data-gallery="projects">
+                    <img src="images/Landscaping (3).jpg" alt="Landscaping Project" loading="lazy">
+                    <div class="project-item-overlay">
+                        <h3>Garden Maintenance</h3>
+                        <p>Commercial - Landscaping</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEFORE/AFTER COMPARISON -->
+    <section class="section-padding section-dark">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Before & After</span>
+                <h2 class="section-title">Transformation <span>Showcase</span></h2>
+                <p class="section-subtitle">See the remarkable difference our work makes.</p>
+            </div>
+            <div class="grid-2 stagger-children">
+                <div class="comparison-container">
+                    <div class="comparison-before">
+                        <img src="images/Paving (20).jpg" alt="Before" style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="comparison-after">
+                        <img src="images/Paving (21).jpg" alt="After" style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="comparison-slider">
+                        <div class="comparison-slider-btn"><i class="fas fa-arrows-left-right"></i></div>
+                    </div>
+                </div>
+                <div class="comparison-container">
+                    <div class="comparison-before">
+                        <img src="images/Renovation (4).jpg" alt="Before" style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="comparison-after">
+                        <img src="images/Renovation (5).jpg" alt="After" style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="comparison-slider">
+                        <div class="comparison-slider-btn"><i class="fas fa-arrows-left-right"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2>Want a Similar Transformation?</h2>
+                <p>Let's discuss your project and create something beautiful together.</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn btn-primary btn-lg ripple">Get Free Quote <i class="fas fa-file-invoice"></i></a>
+                    <a href="https://wa.me/27636030702" target="_blank" class="btn btn-whatsapp btn-lg ripple"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="navbar-logo" style="margin-bottom: var(--spacing-md);">
+                        <img src="images/Logo.jpg" alt="Evans Paving Logo">
+                        <div class="navbar-logo-text"><h1 style="color: var(--color-white);">Evans Paving</h1><span>Building Excellence</span></div>
+                    </a>
+                    <p>Evans Paving Pty Ltd is a premier construction company dedicated to delivering exceptional quality and service across South Africa.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="services.html">Services</a>
+                        <a href="projects.html">Projects</a>
+                        <a href="gallery.html">Gallery</a>
+                        <a href="testimonials.html">Testimonials</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Our Services</h3>
+                    <div class="footer-links">
+                        <a href="services.html#paving">Paving</a>
+                        <a href="services.html#painting">Painting</a>
+                        <a href="services.html#renovations">Renovations</a>
+                        <a href="services.html#aluminium">Aluminium</a>
+                        <a href="services.html#balustrades">Balustrades</a>
+                        <a href="services.html#landscaping">Landscaping</a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Contact Info</h3>
+                    <div class="footer-contact-info">
+                        <div class="footer-contact-item"><i class="fas fa-phone"></i><a href="tel:0636030702">063 603 0702</a></div>
+                        <div class="footer-contact-item"><i class="fas fa-envelope"></i><a href="mailto:apsthendoemulaudzy@icloud.com">apsthendoemulaudzy@icloud.com</a></div>
+                        <div class="footer-contact-item"><i class="fas fa-envelope"></i><a href="mailto:Evansconstruction@foskor.co.za">Evansconstruction@foskor.co.za</a></div>
+                        <div class="footer-contact-item"><i class="fab fa-whatsapp"></i><a href="https://wa.me/27636030702" target="_blank">Chat on WhatsApp</a></div>
+                        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon - Fri: 07:00 - 17:00<br>Sat: 08:00 - 13:00</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Evans Paving Pty Ltd. All rights reserved.</p>
+                <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/27636030702" target="_blank" class="floating-whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:0636030702" class="floating-call" aria-label="Call us"><i class="fas fa-phone"></i></a>
+    <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <div class="lightbox">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <button class="lightbox-nav prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <img src="" alt="Lightbox Image">
+        <button class="lightbox-nav next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
